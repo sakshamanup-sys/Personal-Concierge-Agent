@@ -6,7 +6,7 @@ from google.genai import types
 from mcp_server import LocalVaultMCPServer
 
 class ConciergeOrchestrator:
-  def __init__(self):
+    def __init__(self):
         self.client = genai.Client()
         self.mcp = LocalVaultMCPServer()
         self.memory_file = "session_state.json"
